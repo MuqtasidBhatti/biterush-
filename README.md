@@ -10,21 +10,13 @@ A responsive fast food restaurant website built with pure HTML, CSS, and JavaScr
 
 ---
 
-## 📸 Screenshots
-
-| Hero | Menu | Cart |
-|------|------|------|
-| ![Hero](assets/images/about-hero.jpg) | Menu Grid with filters | Modal order summary |
-
----
-
 ## ✨ Features
 
 - **Sticky navbar** with smooth scroll navigation and active red border accent
 - **Mobile hamburger menu** that slides in on screens under 768px
-- **Animated hero section** with a large display font, tagline, CTA buttons, and stats (50+ items, 10K+ customers, 30min delivery)
+- **Animated hero section** with large display font, tagline, CTA buttons, and stats (50+ items, 10K+ customers, 30min delivery)
 - **Offers ticker** — a scrolling marquee strip with live deal prices
-- **About section** with a two-column grid, image with red border frame effect, and feature points
+- **About section** with two-column grid, image with red border frame effect, and feature points
 - **Dynamic menu** — 16 items across 5 categories (Burgers, Fries, Wraps, Shakes, Deals), rendered via JavaScript and filterable with tab buttons
 - **Cart system** — add items with the `+` button, get a toast notification, view order in a modal with live total calculation and remove support
 - **Contact form** with validation, success message, and 4 info cards (location, phone, email, hours)
